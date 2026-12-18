@@ -38,7 +38,12 @@ export function HeroCover() {
             <div className="flex items-center gap-4">
               <Image src="/avatar.jpg" alt="Amresh Chaurasiya" width={64} height={64}
                 className="size-16 rounded-full object-cover object-[center_28%] lg:hidden" />
-              <p className="type-meta text-accent">Hey, I&apos;m</p>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <p className="type-meta text-accent">Hey, I&apos;m</p>
+                <span className="rounded-full border border-foreground/15 bg-background/60 px-3 py-1 text-sm font-semibold">
+                  2x remote startup.
+                </span>
+              </div>
             </div>
             <h1 id="hero-cover-name" className="font-display mt-3 text-balance text-[clamp(2.6rem,8vw,5.25rem)] font-extrabold leading-[0.98] tracking-[-0.045em]">
               Amresh Chaurasiya<span className="text-accent">.</span>
