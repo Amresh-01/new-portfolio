@@ -63,15 +63,8 @@ export const Hero = () => {
             className="type-body-lg mt-6 max-w-[40rem] border-l-2 border-accent pl-5 text-pretty font-normal text-foreground/85 sm:text-[1.125rem] md:mt-7"
             style={{ ['--i' as never]: 2 } as React.CSSProperties}
           >
-            AI Native Full Stack Developer at{' '}
-            <a
-              href="#"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium text-foreground decoration-accent decoration-2 underline-offset-[6px] hover:underline"
-            >
-              Valoron Consulting
-            </a>
+            Forward Deployed Engineer at{' '}
+            <span className="font-medium text-foreground">Stealth Startup</span>
             . Before that,{' '}
             <span className="font-mono text-[0.95em] tabular-nums">1</span>{' '}
             years of contract and OSS work —{' '}

@@ -209,7 +209,7 @@ export function SiteNav() {
               </span>
             </span>
             <span className="type-meta mt-1 hidden text-muted-foreground normal-case sm:block">
-              AI Native Full Stack Developer{' '}
+              Forward Deployed Engineer{' '}
               <span className="font-display italic text-muted-foreground/80">
                 ·
               </span>{' '}

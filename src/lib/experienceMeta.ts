@@ -21,7 +21,7 @@ export function partitionExperiences() {
   const recent = experiences.filter(
     exp =>
       !isCurrentRole(exp) &&
-      exp.period.includes('2025') &&
+      /2025|2026/.test(exp.period) &&
       !exp.period.includes('Contributing')
   );
   const openSource = experiences.filter(

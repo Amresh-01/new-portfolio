@@ -4,10 +4,10 @@
 
 ## identity
 name: Amresh Chaurasiya
-role: AI Native Full Stack Developer
+role: Forward Deployed Engineer (FDE)
 location: Ghaziabad, India
 email: amresh.codes@gmail.com
-status: AI Native Full Stack Developer at Valoron Consulting. Building Fanito, an AI-powered social platform across frontend, backend, data, and AI-driven product workflows.
+status: Forward Deployed Engineer (FDE) at Stealth Startup.
 
 ## links
 site: https://amreshdev.me
@@ -16,7 +16,8 @@ twitter: https://x.com/Amresh__01
 llms: https://amreshdev.me/llms.txt
 
 ## current
-- Valoron Consulting — AI Native Full Stack Developer, Aug 2026–present
+- Stealth Startup — Forward Deployed Engineer (FDE), Nov 2026–present
+- Valoron Consulting — AI Native Full Stack Developer, Aug 2026–Oct 2026
   Building Fanito, an AI-powered social platform.
   Designing and implementing feed-ranking systems that combine user behavior, content signals, engagement, and author diversity.
   Developing AI-powered features including Economic Health Score and Smart Task Assignment.

@@ -27,11 +27,11 @@ export type OgImageContent = {
 };
 
 const DEFAULT_CONTENT: Required<OgImageContent> = {
-  eyebrow: 'AI Native Full Stack Developer',
+  eyebrow: 'Forward Deployed Engineer',
   title: 'Amresh',
   titleItalic: 'Chaurasiya',
-  subtitle: 'Full Stack Developer @ Valoron Consulting',
-  body: 'Building Fanito & scalable AI workflows.',
+  subtitle: 'Forward Deployed Engineer @ Stealth Startup',
+  body: 'Open source contributor',
   stats: [
     { value: '30+', label: 'Merged PRs' },
     { value: '4+', label: 'Orgs' },

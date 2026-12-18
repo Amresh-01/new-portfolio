@@ -8,9 +8,15 @@ export interface ExperienceItem {
 
 export const experience: ExperienceItem[] = [
   {
+    company: 'Stealth Startup',
+    role: 'Forward Deployed Engineer (FDE)',
+    period: 'Nov 2026 — Present',
+    bullets: [],
+  },
+  {
     role: "AI Native Full Stack Developer",
     company: "Valoron Consulting",
-    period: "Aug 2026 — Present",
+    period: "Aug 2026 — Oct 2026",
     bullets: [
     "Building Fanito, an AI-powered social platform, across frontend, backend, data, and AI-driven product workflows",
     "Designing and implementing feed-ranking systems that combine user behavior, content signals, engagement, and author diversity to improve content relevance",

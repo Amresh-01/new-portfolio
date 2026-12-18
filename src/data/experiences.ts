@@ -40,10 +40,20 @@ const DEVICON = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons';
 
 export const experiences: Experience[] = [
   {
+    company: 'Stealth Startup',
+    role: 'Forward Deployed Engineer (FDE)',
+    period: 'Nov 2026 — Present',
+    isCurrent: true,
+    featured: true,
+    logo: 'stealth.jpg',
+    link: '#',
+    techStack: [],
+    contributions: [],
+  },
+  {
     company: 'Valoron Consulting',
     role: 'AI Native Full Stack Developer',
-    period: 'Aug 2026 — Present',
-    isCurrent: true,
+    period: 'Aug 2026 — Oct 2026',
     featured: true,
     logo: 'valoron.svg',
     link: '#', // Add actual link if available

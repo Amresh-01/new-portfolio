@@ -1,5 +1,6 @@
+import Link from 'next/link';
 import Image from 'next/image';
-import { Baby, Code, Database, Cpu } from 'lucide-react';
+import { Code, Database, Cpu } from 'lucide-react';
 import { AskAiAboutMe } from '@/components/AskAiAboutMe';
 
 /**
@@ -32,119 +33,50 @@ export function HeroCover() {
       />
 
       <div className="relative mx-auto flex w-full max-w-[1200px] flex-1 flex-col px-6 pb-24 pt-[4.5rem] md:px-10 md:pb-28 md:pt-[5.25rem] lg:px-12">
-        <div className="flex items-center justify-between gap-4">
-          <p className="type-meta text-accent">
-            <span className="inline-flex items-center gap-2 align-middle">
-              <span
-                aria-hidden
-                className="inline-block h-1.5 w-1.5 rounded-full bg-accent"
-              />
-              <span>Full Stack Developer</span>
-              <span className="text-muted-foreground/60">·</span>
-              <span className="text-muted-foreground">AI Integration</span>
-              <span className="text-muted-foreground/60">·</span>
-              <span className="text-muted-foreground">Open Source</span>
-            </span>
-          </p>
-          <p className="type-meta hidden text-muted-foreground sm:block">
-            India · IST · 2026
-          </p>
-        </div>
-
-        <div className="mt-12 grid flex-1 grid-cols-1 items-center gap-12 md:mt-16 lg:mt-0 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
-          <div className="order-2 min-w-0 lg:order-1">
-            <p className="type-meta text-accent">
-              <span className="inline-flex items-center gap-2 align-middle">
-                <span
-                  aria-hidden
-                  className="inline-block h-1.5 w-1.5 rounded-full bg-accent"
-                />
-                <span className="text-muted-foreground">About me</span>
-              </span>
+        <div className="my-auto grid items-center gap-8 py-8 lg:grid-cols-[1.25fr_0.85fr] lg:gap-16">
+          <div className="min-w-0">
+            <div className="flex items-center gap-4">
+              <Image src="/avatar.jpg" alt="Amresh Chaurasiya" width={64} height={64}
+                className="size-16 rounded-full object-cover object-[center_28%] lg:hidden" />
+              <p className="type-meta text-accent">Hey, I&apos;m</p>
+            </div>
+            <h1 id="hero-cover-name" className="font-display mt-3 text-balance text-[clamp(2.6rem,8vw,5.25rem)] font-extrabold leading-[0.98] tracking-[-0.045em]">
+              Amresh Chaurasiya<span className="text-accent">.</span>
+            </h1>
+            <p className="font-display mt-4 text-xl italic text-foreground/80">
+              I like knowing what happens between a click and a result.
             </p>
 
-            <h1
-              id="hero-cover-name"
-              className="font-display mt-4 max-w-[14ch] text-balance text-[3rem] font-extrabold leading-[0.94] text-foreground sm:text-[3.75rem] lg:text-[5rem]"
-              style={{
-                letterSpacing: '-0.04em',
-                fontVariationSettings: "'opsz' 144, 'SOFT' 30",
-              }}
-            >
-              hey, I&apos;m{' '}
-              <span
-                className="font-light italic text-foreground"
-                style={{
-                  fontVariationSettings: "'opsz' 144, 'SOFT' 100",
-                }}
-              >
-                Amresh
-              </span>{' '}
-              <span
-                aria-hidden
-                className="font-light not-italic text-foreground/85"
-              >
-                👋
-              </span>
-            </h1>
-
-            <div className="mt-7 max-w-[42rem] border-l-2 border-accent pl-5 md:mt-8 md:pl-6">
-              <ul className="space-y-3.5 text-[1.125rem] leading-[1.45] text-foreground/90 sm:space-y-4 sm:text-[1.25rem] sm:leading-[1.5] md:text-[1.35rem] md:leading-[1.45]">
-                <li className="flex gap-3.5">
-                  <span
-                    aria-hidden
-                    className="mt-[0.7em] h-1.5 w-1.5 shrink-0 rounded-full bg-accent"
-                  />
-                  <span className="text-pretty">
-                    AI Native Full Stack Developer at{' '}
-                    <span className="font-medium text-foreground decoration-accent decoration-2 underline-offset-[6px]">
-                      Valoron Consulting
-                    </span>
-                  </span>
-                </li>
-                <li className="flex gap-3.5">
-                  <span
-                    aria-hidden
-                    className="mt-[0.7em] h-1.5 w-1.5 shrink-0 rounded-full bg-accent"
-                  />
-                  <span className="min-w-0 text-pretty">
-                    <span className="font-mono text-[0.95em] tabular-nums text-foreground">
-                      1
-                    </span>{' '}
-                    years across contract engineering and open source.
-                  </span>
-                </li>
-                <li className="flex gap-3.5">
-                  <span
-                    aria-hidden
-                    className="mt-[0.7em] h-1.5 w-1.5 shrink-0 rounded-full bg-accent"
-                  />
-                  <span className="min-w-0 text-pretty">
-                    More than{' '}
-                    <span className="font-mono text-[0.95em] tabular-nums text-foreground">
-                      30+
-                    </span>{' '}
-                    merged pull requests at{' '}
-                    <span className="font-mono text-[0.95em] tabular-nums text-foreground">
-                      5
-                    </span>{' '}
-                    organizations.
-                  </span>
-                </li>
-              </ul>
+            <div className="mt-7 space-y-3 text-pretty text-lg leading-relaxed">
+              <p>
+                Forward Deployed Engineer at{' '}
+                <strong className="inline-flex items-center gap-2 align-middle font-semibold">
+                  <Image src="/stealth.jpg" alt="" width={24} height={24} className="rounded-full" />
+                  Stealth Startup
+                </strong>
+              </p>
+              <p className="font-semibold">I build tools that show how AI agents make decisions.</p>
+              <p className="max-w-[48ch] text-base text-foreground/75 sm:text-lg">
+                One year in contract engineering and open source. I&apos;ve had{' '}
+                <strong className="text-foreground">30+ pull requests</strong> merged across 5 organizations.
+              </p>
             </div>
 
-            <AskAiAboutMe className="mt-9 max-w-[34rem]" />
-
-            <p className="type-meta mt-16 text-muted-foreground sm:mt-20 lg:mt-24">
-              <span aria-hidden className="text-accent">
-                ↓
-              </span>
-              &nbsp;&nbsp;Scroll for the rest
-            </p>
+            <div className="mt-7 flex flex-wrap items-center gap-3 text-sm font-semibold">
+              <a href="#projects" className="rounded-lg bg-foreground px-4 py-3 text-background hover:opacity-85">
+                View my work <span aria-hidden>↘</span>
+              </a>
+              <a href="#contact" className="rounded-lg border border-foreground/25 px-4 py-3 hover:bg-foreground/5">
+                Book a call
+              </a>
+              <Link href="/resume" className="px-2 py-3 underline decoration-accent underline-offset-4">
+                Resume
+              </Link>
+            </div>
+            <AskAiAboutMe className="mt-8 max-w-[34rem]" />
           </div>
 
-          <div className="order-1 flex justify-center lg:order-2 lg:justify-end">
+          <div className="hidden justify-end lg:flex">
             <div className="relative aspect-[4/5] w-[14rem] overflow-hidden rounded-2xl ring-1 ring-foreground/10 sm:w-[16rem] md:w-[18rem] lg:w-[22rem] xl:w-[24rem]">
               {/* Note: Update the avatar.jpg image later if Amresh has one */}
               <Image
@@ -167,12 +99,7 @@ export function HeroCover() {
                     'radial-gradient(ellipse 80% 60% at 80% 10%, hsl(28 90% 55% / 0.30), transparent 65%)',
                 }}
               />
-              <span
-                aria-hidden
-                className="type-meta pointer-events-none absolute bottom-3 left-3 rounded bg-background/75 px-2 py-0.5 text-foreground/75"
-              >
-                India · IST
-              </span>
+
             </div>
           </div>
         </div>

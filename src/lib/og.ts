@@ -5,9 +5,9 @@ export const OG_IMAGE_PATH = '/opengraph-image';
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 } as const;
 
 export const DEFAULT_OG = {
-  title: 'Amresh Chaurasiya — AI Native Full Stack Developer',
+  title: 'Amresh Chaurasiya — Forward Deployed Engineer',
   description:
-    'AI Native Full Stack Developer building Fanito and contributing to open source.',
+    'Forward Deployed Engineer at a stealth startup and contributing to open source.',
   siteName: SITE_NAME,
   url: SITE_URL,
 } as const;

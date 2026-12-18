@@ -6,7 +6,7 @@ import {
 
 export const runtime = 'nodejs';
 export const alt =
-  'Amresh Chaurasiya — AI Native Full Stack Engineer at Valoron Consulting';
+  'Amresh Chaurasiya — Forward Deployed Engineer at Stealth Startup';
 export const size = ogImageSize;
 export const contentType = ogImageContentType;
 

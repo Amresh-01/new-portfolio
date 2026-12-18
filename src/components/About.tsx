@@ -40,9 +40,7 @@ const PROOF_POINTS: { idx: string; body: React.ReactNode }[] = [
     idx: '01',
     body: (
       <>
-        Currently engineering{' '}
-        <span className="font-medium text-foreground">Fanito</span>, an AI-powered social platform, utilizing{' '}
-        <span className="font-mono tabular-nums text-foreground">Supabase</span> and PostgreSQL for high-scale data workflows.
+        For Fanito, I balanced what people clicked on with how often they saw posts from the same author.
       </>
     ),
   },
@@ -101,18 +99,18 @@ export const About = () => {
       <div className="grid gap-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:gap-12 lg:gap-14">
         <div className="min-w-0 space-y-4 text-base leading-relaxed text-muted-foreground">
           <p className="text-pretty">
-            I am an{' '}
+            I&apos;m a{' '}
             <span className="font-medium text-foreground">
-              AI Native Full Stack Developer
+              Forward Deployed Engineer
             </span>{' '}
-            currently working at Valoron Consulting. I specialize in building complex applications that leverage{' '}
-            <TechMention name="Next.js" iconSrc={TECH_ICONS.nextjs} invert />{' '}
-            for robust frontends and{' '}
-            <TechMention name="Python" iconSrc={TECH_ICONS.python} /> with{' '}
-            <TechMention name="PostgreSQL" iconSrc={TECH_ICONS.postgres} /> for powerful data-driven backends.
+            at Stealth Startup. At Valoron Consulting, I worked on Fanito, a social platform. I built the logic that decides which posts show up first in your feed.
           </p>
           <p className="text-pretty">
-            My engineering philosophy centers around deeply integrating AI directly into product architectures, orchestrating autonomous multi-step agents, and maintaining high observability across distributed systems.
+            I build interfaces with{' '}
+            <TechMention name="Next.js" iconSrc={TECH_ICONS.nextjs} invert />{' '}
+            and backend services with{' '}
+            <TechMention name="Python" iconSrc={TECH_ICONS.python} /> and{' '}
+            <TechMention name="PostgreSQL" iconSrc={TECH_ICONS.postgres} />. I also built GraphSight Pro to help developers trace what each AI agent did and see where a task went wrong.
           </p>
         </div>
 

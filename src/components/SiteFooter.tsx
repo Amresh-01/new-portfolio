@@ -37,15 +37,8 @@ export function SiteFooter() {
               Amresh{' '}
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              AI Native Full Stack Developer at{' '}
-              <a
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-medium text-foreground decoration-accent decoration-2 underline-offset-[5px] hover:underline"
-              >
-                Valoron Consulting
-              </a>
+              Forward Deployed Engineer at{' '}
+              <span className="font-medium text-foreground">Stealth Startup</span>
               . Built with Next.js, hand-written CSS, and{' '}
               <span className="font-mono tabular-nums">∞</span> coffee.
             </p>

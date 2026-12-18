@@ -48,17 +48,17 @@ const structuredData = [
     name: SITE_NAME,
     url: SITE_URL,
     description:
-      'AI Native Full Stack Developer. Building Fanito and contributing to open source.',
+      'Forward Deployed Engineer. Working at a stealth startup and contributing to open source.',
   },
   {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: SITE_NAME,
     url: SITE_URL,
-    jobTitle: 'AI Native Full Stack Developer',
+    jobTitle: 'Forward Deployed Engineer',
     worksFor: {
       '@type': 'Organization',
-      name: 'Valoron Consulting',
+      name: 'Stealth Startup',
     },
     sameAs: [
       'https://github.com/Amresh-01',
