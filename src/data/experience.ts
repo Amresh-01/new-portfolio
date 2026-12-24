@@ -9,7 +9,7 @@ export interface ExperienceItem {
 export const experience: ExperienceItem[] = [
   {
     company: 'Stealth Startup',
-    role: 'Forward Deployed Engineer (FDE)',
+    role: 'Founding Engineer',
     period: 'Nov 2026 — Present',
     bullets: [],
   },
